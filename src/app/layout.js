@@ -29,7 +29,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" data-theme="industrial" className={`${geistSans.variable} ${geistMono.variable}`} >
       <body>{children}</body>
     </html>
   );
