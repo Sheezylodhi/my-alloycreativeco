@@ -4,6 +4,9 @@ import AlloyUniverse from "@/components/AlloyUniverse";
 import InsideAlloy from "@/components/InsideAlloy";
 import AlloyApproach from "@/components/AlloyApproach";
 import SelectedWork from "@/components/SelectedWork";
+import IndustryAtlas from "@/components/IndustryAtlas";
+import ClientJournal from "@/components/ClientJournal";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -14,6 +17,9 @@ export default function Home() {
        <InsideAlloy />
        <AlloyApproach />
        <SelectedWork />
+       <IndustryAtlas />
+       <ClientJournal />
+       <Footer />
     </main>
   );
 }
